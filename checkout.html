@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXORA – Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="checkout-page">
+    <header class="navbar">
+      <a class="logo" href="index.html">LUXORA</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </header>
+
+    <div class="steps">
+      <span>1. Shop</span>
+      <span>2. Cart</span>
+      <span class="active">3. Checkout</span>
+    </div>
+
+    <!-- ===== PAYMENT (DEMO) ===== -->
+    <section class="section card checkout" id="payment">
+      <h2>Checkout (demo)</h2>
+      <label class="method">
+        <input type="radio" name="pay" checked>
+        📲 UPI
+      </label>
+      <label class="method">
+        <input type="radio" name="pay">
+        💳 Credit or debit card
+      </label>
+      <label class="method">
+        <input type="radio" name="pay">
+        🏦 Net banking
+      </label>
+      <label class="method">
+        <input type="radio" name="pay">
+        💵 Cash on delivery
+      </label>
+      <input class="pick" type="checkbox" id="order">
+      <label class="button" for="order">Place Order</label>
+      <p class="done">Demo order placed. No money was charged.</p>
+    </section>
+  </body>
+</html>
